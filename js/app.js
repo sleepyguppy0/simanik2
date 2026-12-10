@@ -100,7 +100,7 @@ function setSync() {
 /* Transport REST: fetch POST text/plain (tanpa preflight CORS) ke Web App GAS. */
 const GAS_URL = (window.SIMANIK_CONFIG || {}).GAS_URL || '';
 const _inflight = {};
-const READ_FN = /^api_(bootstrap|crmList|getLog|rahasiaGet|getFile)$/;
+const READ_FN = /^api_(bootstrap|getLog|rahasiaGet|getFile)$/;
 async function post(body, ms = 45000) {
   if (!GAS_URL || /GANTI/.test(GAS_URL)) throw new Error('Alamat server (GAS_URL) belum diatur di js/config.js.');
   const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), ms);
@@ -941,7 +941,6 @@ $('#loginForm').addEventListener('submit', async e => {
   const rest = 1800 - (Date.now() - t0); if (rest > 0) await sleep(rest); // beri waktu animasi logo tampil
   $('#boot').classList.add('out'); await sleep(400);
   S.page = 'dashboard'; showApp(); restoreQ();
-  if (isOwner() && window.crmLoad) setTimeout(() => crmLoad(), 2500); // prefetch CRM di latar belakang
   b.disabled = false; b.textContent = 'Masuk';
 });
 

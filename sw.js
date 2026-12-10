@@ -1,7 +1,7 @@
 // Service worker SIMANIK — hanya menyimpan cangkang aplikasi (HTML/CSS/JS/ikon).
 // Data & permintaan ke Google Apps Script TIDAK PERNAH di-cache (data selalu segar dan aman).
-const CACHE = 'simanik-shell-v3';
-const ASSETS = ['./', './index.html', './css/style.css', './js/config.js', './js/app.js', './js/crm.js', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'simanik-shell-v4';
+const ASSETS = ['./', './index.html', './css/style.css', './js/config.js', './js/app.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))));

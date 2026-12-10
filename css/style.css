@@ -345,16 +345,3 @@ body.drawer-open{overflow:hidden}
 .rem{display:flex;gap:10px;align-items:flex-start;margin:2px 0 14px;font-size:.875rem;cursor:pointer;min-height:44px;line-height:1.35}
 .rem input,.login-c .rem input{width:22px;height:22px;min-height:0;padding:0;margin-top:1px;flex:none;accent-color:var(--pri)}
 .rem small{display:block;color:var(--muted);font-size:.75rem}
-
-/* ===== CRM Kontak & Pesan ===== */
-.kc{display:flex;flex-direction:column;gap:8px;padding:14px}
-.kc .hd{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
-.kc .hd b{overflow-wrap:break-word}
-.kc-t{display:flex;flex-wrap:wrap;gap:6px}
-.kc-h{display:grid;gap:8px;margin-top:8px;max-height:260px;overflow:auto}
-.kc-h>div{padding:8px 10px;background:var(--card2);border-radius:10px}
-.lnk a.t{text-decoration:none}
-#k-body .card h3{color:var(--text)}
-.install-bar{margin-top:12px;display:flex;justify-content:center}
-.install-bar .btn{min-height:44px}
-.install-hint{margin-top:10px;font-size:.8125rem;color:var(--muted);text-align:center}
